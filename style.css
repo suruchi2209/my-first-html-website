@@ -1,7 +1,8 @@
 body{
-  background-color:black;
+  background-color:white;
 }
 h1{
   color:red;
   font-family:arial;
+  text-align:center;
 }
