@@ -6,14 +6,15 @@ h1{
   font-family:arial;
   text-align:center;
 }
-div{ width:50px;
+div{ width:450px;
      height:40px;
-     margin-right:100px;
+     margin-right:10px;
 background-color:black;
      padding:25px;
-     font-color:blue;
+       color:blue;
    }
-button{
+#search{
   background-color:yelllow;
 }
+p{color:violet;}
      
