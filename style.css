@@ -22,10 +22,10 @@ background-color:black;
    }
 nav a { color:blue;
    text-decoration:none;
-   margin:0;
+   margin-right:200;
  }
 #search{
-  background-color:yelllow;
+  background-color:#4cdd00;
   color:red;
 }
 p{
