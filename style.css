@@ -42,4 +42,9 @@ h3{
       background-color:blue;
       padding:25px;
     div{
-      height:600px;}
+      widht:100%;
+      height:600px
+    text-align:center;
+    colour:yellow;
+    font-weight:500;
+    background-color:grey;}
