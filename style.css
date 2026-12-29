@@ -18,15 +18,15 @@ text-decoration:none;
     padding: 25px;
     border-radius: 5px;
     display:block;
-    text-align: center;
-    border-radius: 2px;
+    text-align: center;
     
 }
 #search {
     
-    background-color:beige;
+    background-color:lightcoral;
     color:black;
     padding: 25px;
+border-radius:5px;
     
 }
 
