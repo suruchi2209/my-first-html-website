@@ -18,7 +18,8 @@ text-decoration:none;
     padding: 25px;
     border-radius: 5px;
     display:block;
-    text-align: center;
+    text-align: center;
+
     
 }
 
@@ -30,9 +31,16 @@ text-align:center;}
 p {color:rgb(18, 151, 253);
  text-align:center;
  }
+.category container{
+     display:flex;
+     flex-direction:row;
+     flex-wrap:nowrap;
+     gap:20px;}
+.category{
+     text-align:center;}
  header {
 
-    color:red;
+    color:#d4a373;
       font-weight:700;
       
 
