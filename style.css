@@ -36,11 +36,11 @@ p {color:rgb(18, 151, 253);
      flex-direction:row;
      flex-wrap:nowrap;
      gap:20px;}
-.category{
-     text-align:center;}
+
  header {
-    color:#d4a373;
+    color:Red;
       font-weight:700;
+text-align:center;
  }
 h3{
     color:red;
