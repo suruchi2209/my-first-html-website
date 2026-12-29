@@ -31,17 +31,18 @@ text-decoration:none;
 }
 
 div{
-    background-color:#454545;
+    background-color:black;
 }
 h1{ color:#b2307c;
 text-align:center;}
 p {color:rgb(18, 151, 253);
  text-align:center;
  }
- . explore img {
-    object-fit: cover;
-    background-repeat: no-repeat;
-align-items: center;
+ header {
+
+    color:red;
+      font-weight:700;
+      
 
  }
 
