@@ -31,11 +31,10 @@ text-decoration:none;
 }
 
 div{
-    background-color: black;
+    background-color: light pink;
 }
 h1{ color:#b2307c;
-text-align:center;
-text-decoration: underline;}
+text-align:center;}
 p {color:rgb(18, 151, 253);
  text-align:center;
  }
