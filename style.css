@@ -31,7 +31,7 @@ text-align:center;}
 p {color:rgb(18, 151, 253);
  text-align:center;
  }
-.category container{
+.category-container{
      display:flex;
      flex-direction:row;
      flex-wrap:nowrap;
@@ -39,13 +39,9 @@ p {color:rgb(18, 151, 253);
 .category{
      text-align:center;}
  header {
-
     color:#d4a373;
       font-weight:700;
-      
-
  }
-
 h3{
     color:red;
     text-align:left;
@@ -57,7 +53,7 @@ h3{
     font-weight: 500;
 font-family: Georgia, 'Times New Roman', Times, serif;}
    #title{
-    color:color-mix(in srgb, color percentage, color percentage);
+    color:rosewood;
     text-align:center;
     font-weight: bolder;
     text-decoration-line: underline;
