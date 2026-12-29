@@ -34,7 +34,7 @@ p {color:rgb(18, 151, 253);
 .category-container{
      display:flex;
      flex-direction:row;
-     flex-wrap:nowrap;
+     flex-wrap:wrap;
      gap:20px;}
 
  header {
