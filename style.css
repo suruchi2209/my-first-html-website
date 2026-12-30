@@ -1,9 +1,8 @@
 body
 { background-color: lavenderblush;}
 h2{
-     color:blueviolet;
-   text-align:center;
-font-weight:500;}
+     color: pink;
+   text-align:center;}
 
 a { 
     padding:10px;
@@ -89,13 +88,4 @@ font-weight: 600;
 button { background-color: lightcoral;
 color:black;
 border-radius: 4px;}
-@media screen and( max-width:768px){
-     body{
-          width:100%;
-          font-size:14px;}
-     img{
-          max-width:100%;
-          height:auto;}
-     .shop{ width:100%;
-          }
-}
+
